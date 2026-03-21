@@ -51,6 +51,33 @@ body {
 =============================== */
 .stats {
     margin: 20px 0;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.total{
+    padding: 20px;
+border-radius:16px;
+min-width: 100px;
+flex: 1;
+background-color: #ccc;
+}
+
+.ativas{
+    padding: 20px;
+border-radius:16px;
+min-width: 100px;
+flex: 1;
+background-color: #ccc;
+}
+
+.completas{
+    padding: 20px;
+border-radius:16px;
+min-width: 100px;
+flex: 1;
+background-color: #ccc;
 }
 
 /* ===============================
